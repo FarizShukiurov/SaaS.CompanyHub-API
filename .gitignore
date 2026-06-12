@@ -1,0 +1,20 @@
+## Build outputs
+[Bb]in/
+[Oo]bj/
+
+## Visual Studio cache and settings
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+
+## VS Code settings
+.vscode/
+!.vscode/extensions.json
+
+## Docker local files
+.dockerignore
+docker-compose.override.yml
+
+## User Secrets
+secrets.json
